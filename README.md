@@ -192,15 +192,41 @@ Diagnostics endpoint to check if the server is healthy.
 
 ---
 
-## 📱 Connecting the Android App (**Wapi Ai smart reply**)
+## 📱 Android App Setup & Compatibility Guide (**Wapi Ai smart reply**)
 
-1. Download the **`Wapi Ai smart reply`** Android APK (`app-debug.apk`) from the **Releases** tab of the main repository.
-2. Install and launch **Wapi Ai smart reply** on your Android device.
-3. Tap the side menu (☰) ➔ **Backend Integration**.
-4. Paste your server URL (e.g. `https://your-bot-server.vercel.app` or `http://192.168.x.x:3000`).
-5. Tap **Save & Test Connection** ➔ You will see `✓ Connection successful`.
-6. Enable **Notification Access** and **Disable Battery Optimization** on the dashboard.
-7. Your WhatsApp is now an autonomous 24/7 AI customer service agent!
+### 📱 Device Compatibility & Testing Notes
+* ✅ **Tested & Verified On**: **Samsung** (One UI) and **Vivo** (Funtouch OS / OriginOS) devices.
+* ⚠️ **Other Phone Models (Xiaomi, Oppo, Realme, OnePlus, Transsion)**: Some custom Android skins have aggressive permission managers. Ensure you allow **AutoStart**, **Allow Background Activity**, and set Battery Optimization to **Unrestricted**.
+
+---
+
+### 📥 Installation & Setup Steps
+
+1. **Download APK**:
+   * Grab **`Wapi Ai smart reply`** (`app-debug.apk`) from the **[Releases](https://github.com/SachalVerse/Wapi-AI-Smart/releases)** tab.
+
+2. **Google Play Protect Notice**:
+   * When sideloading a debug APK, Google Play Protect may show a warning:
+   * Tap **"More details"** ➔ **"Install anyway"**.
+   * *(Alternatively, temporarily disable "Scan apps with Play Protect" in Google Play Store ➔ Settings ➔ Play Protect during installation).*
+
+3. **Restricted Settings Unlock (Android 13 / 14 / 15)**:
+   * If the **Notification Access** toggle is greyed out:
+     1. Open phone **Settings** ➔ **Apps** ➔ **Wapi Ai smart reply**.
+     2. Tap the **3 dots (⋮)** in the top-right corner.
+     3. Tap **"Allow restricted settings"** and confirm with your phone PIN/fingerprint.
+     4. Return to the app and turn **Notification Access** ON.
+
+4. **Connect to Your Backend**:
+   * Open **Wapi Ai smart reply** on your phone.
+   * Open the side menu (☰) ➔ **Backend Integration**.
+   * Paste your live server URL (e.g. `https://your-bot-server.vercel.app` or `http://192.168.x.x:3000`).
+   * Tap **Save & Test Connection** ➔ verify `✓ Connection successful`.
+
+5. **24/7 Background Permissions**:
+   * In the app dashboard, tap **"Disable Battery Optimization"** ➔ Select **Unrestricted / Don't optimize**.
+   * Tap **"AutoStart Settings"** ➔ enable **AutoStart / Background Activity**.
+   * *(Optional)* Lock the app in your Recent Apps screen to prevent accidental closing.
 
 ---
 
