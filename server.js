@@ -127,8 +127,14 @@ async function generateChatbotReply(sessionId, userText) {
 
   const groqApiKey = (process.env.GROQ_API_KEY || '').trim();
   if (groqApiKey && groqApiKey !== 'gsk_your_groq_api_key_here') {
-    const groqModels = ['llama-3.3-70b-versatile', 'llama-3.1-8b-instant'];
-    for (const model of groqModels) {
+    const groqModels = [
+      (process.env.GROQ_MODEL || 'openai/gpt-oss-20b').trim(),
+      'openai/gpt-oss-20b',
+      'openai/gpt-oss-120b'
+    ];
+    const uniqueModels = [...new Set(groqModels)];
+
+    for (const model of uniqueModels) {
       try {
         const response = await fetch('https://api.groq.com/openai/v1/chat/completions', {
           method: 'POST',
