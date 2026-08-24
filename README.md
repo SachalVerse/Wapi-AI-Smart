@@ -132,9 +132,8 @@ This repository is a starter template. You can easily adapt it for your exact bu
 
 | Variable | Required | Description | Default |
 | :--- | :---: | :--- | :--- |
-| `PORT` | Optional | Port for the HTTP server | `3000` |
-| `GROQ_API_KEY` | Optional | Free Groq API Key ([console.groq.com](https://console.groq.com/keys)) | Built-in smart rules engine |
-| `GROQ_MODEL` | Optional | Groq model (`openai/gpt-oss-20b`, `llama-3.3-70b-versatile`, etc.) | `openai/gpt-oss-20b` |
+| `PORT` | Optional | Port for the Node.js HTTP server | `3000` |
+| `GROQ_API_KEY` | Optional | Free Groq API Key ([console.groq.com](https://console.groq.com/keys)) | Built-in smart rules engine (Works without API key!) |
 | `DATABASE_URL` | Optional | PostgreSQL connection string (NeonDB / Supabase) | In-memory catalog fallback |
 
 ---
