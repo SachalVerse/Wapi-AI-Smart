@@ -106,8 +106,8 @@ This repository is a starter template. You can easily adapt it for your exact bu
 
 1. **Clone repository**:
    ```bash
-   git clone https://github.com/your-username/bot-server.git
-   cd bot-server
+   git clone https://github.com/SachalVerse/Wapi-AI-Smart.git
+   cd Wapi-AI-Smart
    ```
 
 2. **Install dependencies**:
